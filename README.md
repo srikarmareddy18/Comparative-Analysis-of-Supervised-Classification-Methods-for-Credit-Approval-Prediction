@@ -1,0 +1,2 @@
+# Comparative-Analysis-of-Supervised-Classification-Methods-for-Credit-Approval-Prediction
+This project compares Linear Discriminant Analysis (LDA), Decision Trees, k-Nearest Neighbors (kNN), and Support Vector Machines (SVM) for binary credit approval classification. PCA is also evaluated for dimensionality reduction, with model performance assessed using Type I and Type II error rates on test data
